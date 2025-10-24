@@ -35,7 +35,7 @@ export default function About() {
                   </h2>
                 <div className="max-w-3xl">
                       <p className="text-lg text-[#333333] font-medium text-pretty leading-relaxed mt-5">
-                          For over 15 years, Al Aleem Academy has been a beacon of educational excellence, nurturing young minds from kindergarten through secondary education. Our commitment to holistic development ensures that every
+                          For 25 years, Al Aleem Academy has been a beacon of educational excellence, nurturing young minds from kindergarten through secondary education. Our commitment to holistic development ensures that every
                           student receives not just academic knowledge, but also the values and skills needed for success in life.
                       </p>
                       <p className=" text-lg text-[#333333] font-medium text-pretty leading-relaxed mt-3 ">

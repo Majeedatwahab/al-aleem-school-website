@@ -40,7 +40,7 @@ export default function Contact(){
                                 </div>
                                 <div>
                                     <h4 className="font-semibold mb-1">Phone</h4>
-                                    <p className="text-[#636363] font-semibold">+1 (555) 123-4567</p>
+                                    <p className="text-[#636363] font-semibold">+234 8023969341</p>
                                 </div>
                             </div>
 

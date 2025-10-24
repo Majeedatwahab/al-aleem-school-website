@@ -68,7 +68,7 @@ export default function Programs(){
                                             ))}
                                         </ul>
                                     </div>
-                                    <button className=" mt-4 flex justify-center items-center border border-gray-200 px-2 py-1 w-full rounded-lg font-semibold hover:bg-amber-200 bg-transparent">Learn More</button>
+                        
 
                               </div>
                             ))}

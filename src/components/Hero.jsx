@@ -19,13 +19,17 @@ export default function Hero() {
 
                     {/* CTA Buttons */}
                     <div className="mt-8 flex flex-col sm:flex-row gap-4 ">
-                        <button className="bg-[#800000] text-white px-6 py-3 rounded-md font-bold cursor-pointer flex items-center group">
-                            Explore Programs
-                            <FaArrowRight className="inline ml-2 group-hover:translate-x-1 transition-transform" />
-                        </button>
-                        <button className="bg-white px-6 py-3 border border-gray-300 font-bold rounded-md hover:bg-[#FFFDDD] cursor-pointer">
-                            Schedule a Visit
-                        </button>
+                       <a href="#programs">
+                            <button className="bg-[#800000] text-white px-6 py-3 rounded-md font-bold cursor-pointer flex items-center group">
+                                Explore Programs
+                                <FaArrowRight className="inline ml-2 group-hover:translate-x-1 transition-transform" />
+                            </button>
+                       </a>
+                       <a href="#contact">
+                            <button className="bg-white px-6 py-3 border border-gray-300 font-bold rounded-md hover:bg-[#FFFDDD] cursor-pointer">
+                                Schedule a Visit
+                            </button>
+                       </a>
                     </div>
 
                     {/* Stats */}
@@ -42,8 +46,8 @@ export default function Hero() {
                         </div>
                         <div className="flex flex-col items-center">
                             <FiAward className="text-[#800000] h-10 w-10" />
-                            <p className="text-2xl text-[#800000] font-bold mt-3">15+</p>
-                            <span className="text-[#333333] font-medium">Years Excellence</span>
+                            <p className="text-2xl text-[#800000] font-bold mt-3">25</p>
+                            <span className="text-[#333333] font-medium">Years Of Excellence</span>
                         </div>
                     </div>
                 </div>
